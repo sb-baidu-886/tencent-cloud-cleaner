@@ -25,23 +25,23 @@
 ### 一键执行（推荐）
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/K4y/tencent-cloud-cleaner/main/clean.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/sb-baidu-886/tencent-cloud-cleaner/master/clean.sh | sudo bash
 ```
 
 ### 先检测再清理
 
 ```bash
 # 仅检测，不执行任何清理
-curl -fsSL https://raw.githubusercontent.com/K4y/tencent-cloud-cleaner/main/clean.sh | sudo bash -s -- --dry-run
+curl -fsSL https://raw.githubusercontent.com/sb-baidu-886/tencent-cloud-cleaner/master/clean.sh | sudo bash -s -- --dry-run
 
 # 确认后执行清理
-curl -fsSL https://raw.githubusercontent.com/K4y/tencent-cloud-cleaner/main/clean.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/sb-baidu-886/tencent-cloud-cleaner/master/clean.sh | sudo bash
 ```
 
 ### 手动执行
 
 ```bash
-git clone https://github.com/K4y/tencent-cloud-cleaner.git
+git clone https://github.com/sb-baidu-886/tencent-cloud-cleaner.git
 cd tencent-cloud-cleaner
 sudo bash clean.sh
 ```
